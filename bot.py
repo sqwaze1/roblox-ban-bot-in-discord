@@ -625,16 +625,16 @@ async def infoban_command(interaction: discord.Interaction, username: str):
     ],
     reason=[
         app_commands.Choice(
-            name="Proofs haven't been provided (video) 🎥",
-            value="Proofs haven't been provided (video) 🎥",
+            name="Proofs hasn't been provided (screenshot or video) 🎥.",
+            value="Proofs hasn't been provided (screenshot or video) 🎥.",
         ),
         app_commands.Choice(
-            name="Missing the exploiter username (in the clip) ⚠️",
-            value="Missing the exploiter username (in the clip) ⚠️",
+            name="Missing the exploiter username (in the clip) ⚠️.",
+            value="Missing the exploiter username (in the clip) ⚠️.",
         ),
         app_commands.Choice(
-            name="This isn't an exploiter ❗",
-            value="This isn't an exploiter ❗",
+            name="This isn't an exploiter ❗.",
+            value="This isn't an exploiter ❗.",
         ),
     ],
 )
@@ -707,7 +707,7 @@ async def closerep_command(
     embed.add_field(name="🛡 Closed by", value=interaction.user.mention, inline=True)
     embed.set_footer(text="Report closed")
 
-    await channel.send(embed=embed)
+    await channel.send(content=owner_mention, embed=embed)
     await interaction.followup.send("Report closed.", ephemeral=True)
 
 
